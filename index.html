@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Actividades de IA para Docentes - Aprende ingeniería de prompts, iteración y generación de contenido profesional.">
+    <title>IA para Docentes | Portal de Actividades Educativas</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg: #0B1220;
+            --surface: #111A2E;
+            --text: #EAF0FF;
+            --muted: #A9B4D0;
+            --primary: #3B82F6;
+            --primary-2: #60A5FA;
+            --accent: #22C55E;
+            --border: rgba(234, 240, 255, 0.12);
+            --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+            --font-display: 'Poppins', sans-serif;
+            --font-body: 'Inter', sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--bg);
+            color: var(--text);
+            font-family: var(--font-body);
+            font-size: 1rem;
+            line-height: 1.6;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        /* Skip Link */
+        .skip-link {
+            position: absolute;
+            top: -40px;
+            left: 0;
+            background-color: var(--primary);
+            color: white;
+            padding: 0.5rem 1.5rem;
+            text-decoration: none;
+            z-index: 100;
+            border-radius: 4px;
+            font-weight: 600;
+        }
+
+        .skip-link:focus {
+            top: 0;
+        }
+
+        button:focus-visible,
+        a:focus-visible {
+            outline: 3px solid var(--primary);
+            outline-offset: 2px;
+        }
+
+        /* Header */
+        .header {
+            background-color: var(--surface);
+            padding: 4rem 0;
+            border-bottom: 1px solid var(--border);
+            text-align: center;
+            flex-grow: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .header__content {
+            text-align: center;
+        }
+
+        .header__title {
+            font-family: var(--font-display);
+            font-size: clamp(2rem, 6vw, 3.5rem);
+            font-weight: 700;
+            margin-bottom: 1rem;
+            color: var(--primary-2);
+        }
+
+        .header__subtitle {
+            font-size: clamp(1rem, 2vw, 1.25rem);
+            color: var(--muted);
+            margin-bottom: 3rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .header__description {
+            color: var(--text);
+            margin-bottom: 3rem;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+            font-size: 1.05rem;
+            line-height: 1.8;
+        }
+
+        /* Botón */
+        .btn {
+            display: inline-block;
+            padding: 1rem 3rem;
+            background-color: var(--accent);
+            color: var(--bg);
+            text-decoration: none;
+            border: none;
+            border-radius: 8px;
+            font-family: var(--font-body);
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(34, 197, 94, 0.3);
+        }
+
+        .btn:focus-visible {
+            outline: 3px solid var(--primary);
+            outline-offset: 2px;
+        }
+
+        /* Footer */
+        .footer {
+            background-color: var(--surface);
+            border-top: 1px solid var(--border);
+            padding: 2rem 0;
+            text-align: center;
+            margin-top: auto;
+        }
+
+        .footer__text {
+            font-size: 0.85rem;
+            color: var(--muted);
+            margin-bottom: 0.5rem;
+        }
+
+        .footer__license {
+            font-size: 0.8rem;
+            color: var(--muted);
+        }
+
+        /* Responsive */
+        @media (max-width: 640px) {
+            .header {
+                padding: 2rem 0;
+            }
+
+            .header__title {
+                margin-bottom: 0.75rem;
+            }
+
+            .header__subtitle,
+            .header__description {
+                margin-bottom: 2rem;
+            }
+
+            .btn {
+                padding: 0.75rem 2rem;
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Skip Link -->
+    <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+
+    <!-- Header / Main Content -->
+    <header class="header">
+        <div class="container">
+            <div class="header__content" id="main-content">
+                <h1 class="header__title">IA para Docentes</h1>
+                <p class="header__subtitle">Portal de Actividades Educativas en Abierto</p>
+                
+                <p class="header__description">
+                    Aprende a dominar la ingeniería de prompts, iteración de contenido, 
+                    generación profesional y buenas prácticas éticas con inteligencia artificial. 
+                    Recursos diseñados para docentes que desean integrar IA en su enseñanza.
+                </p>
+
+                <a href="./landing/index.html" class="btn" title="Iniciar Actividad 1">
+                    🚀 Comenzar Actividad 1
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p class="footer__text">
+                © 2026 IA para Docentes | Actividades Educativas
+            </p>
+            <p class="footer__license">
+                📖 Recurso en Abierto | Libre para uso educativo
+            </p>
+        </div>
+    </footer>
+</body>
+</html>

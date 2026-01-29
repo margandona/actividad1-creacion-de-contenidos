@@ -1,0 +1,213 @@
+<!-- 
+INSTRUCCIONES RÁPIDAS PARA EJECUTAR LA LANDING PAGE
+
+================================================================================
+1. ABRIR CON LIVE SERVER (Recomendado - VS Code)
+================================================================================
+
+Paso 1: En VS Code, asegúrate de estar en la carpeta "landing"
+        File > Open Folder > Selecciona la carpeta "landing"
+
+Paso 2: Click derecho en "index.html" > "Open with Live Server"
+        (Si no ves esta opción, instala la extensión "Live Server" primero)
+
+Paso 3: El navegador se abrirá automáticamente en http://localhost:5500
+
+✅ ¡Listo! La página se recargará automáticamente al guardar cambios.
+
+
+================================================================================
+2. ABRIR CON PYTHON (Si no tienes Live Server)
+================================================================================
+
+Paso 1: Abre PowerShell o Terminal en la carpeta "landing"
+
+Paso 2: Ejecuta este comando:
+        python -m http.server 8000
+
+Paso 3: Abre el navegador e ingresa: http://localhost:8000
+
+✅ La página estará disponible en el puerto 8000.
+
+
+================================================================================
+3. CONFIGURAR URLs ANTES DE DESPLEGAR
+================================================================================
+
+IMPORTANTE: Debes reemplazar dos placeholders de URLs:
+
+Archivo: index.html
+
+Línea ~120:  src="EDPUZZLE_EMBED_URL"
+             ↓ Reemplaza con tu URL de Edpuzzle embed
+             Ejemplo: src="https://edpuzzle.com/embed/5f8a2c3b1d0e4f2a8c3b1d0e"
+
+Línea ~155:  src="YOUTUBE_EMBED_URL"
+             ↓ Reemplaza con tu URL de YouTube embed
+             Ejemplo: src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+
+Lineas ~49 y ~357: href="../recurso-educativo-1/index.html"
+                   ↓ Ajusta la ruta según tu estructura de carpetas
+                   (si está en otra carpeta, actualiza la ruta relativa)
+
+
+================================================================================
+4. FUNCIONALIDADES PRINCIPALES
+================================================================================
+
+✓ HEADER - Título + Botones de navegación
+  → "Ver videotutorial" hace scroll suave
+  → "Abrir Recurso Educativo" enlaza a la página anterior
+
+✓ TABS - Cambiar entre Edpuzzle y YouTube+Quiz
+  → Click en los botones o usa Flecha Izquierda/Derecha
+
+✓ QUIZ MODE (YouTube)
+  → Botón "🎯 Iniciar Modo Quiz"
+  → Temporizador comienza (0:00 a 0:05)
+  → Pregunta 1 aparece a los 2 segundos
+  → Pregunta 2 aparece a los 4 segundos
+  → Responde V/F y recibe feedback inmediato
+
+✓ ACCORDION FAQ
+  → Click para expandir/contraer preguntas
+  → Incluye 2 ejemplos de código
+
+✓ CHECKLIST
+  → Marca los pasos que completes (sin guardar datos)
+
+✓ ACCESIBILIDAD
+  → Skip Link: Presiona Tab cuando abre la página
+  → Navegación por teclado completa
+  → Focus ring azul visible
+  → Respeta preferencias de movimiento reducido
+
+
+================================================================================
+5. ESTRUCTURA DE ARCHIVOS
+================================================================================
+
+landing/
+├── index.html              (Estructura HTML semántica)
+├── css/
+│   └── styles.css          (Diseño responsive mobile-first)
+├── js/
+│   └── main.js             (Lógica interactiva: tabs, quiz, accordion)
+├── README.md               (Documentación completa)
+└── QUICKSTART.txt          (Este archivo)
+
+
+================================================================================
+6. NAVEGADORES SOPORTADOS
+================================================================================
+
+✅ Chrome/Chromium (versión 90+)
+✅ Firefox (versión 88+)
+✅ Safari (versión 14+)
+✅ Edge (versión 90+)
+
+Todos los navegadores modernos soportan:
+- CSS Grid y Flexbox
+- Elementos nativos <details>/<summary>
+- ARIA attributes
+- Focus-visible
+
+
+================================================================================
+7. PALETA DE COLORES
+================================================================================
+
+Fondo:        #0B1220 (muy oscuro)
+Superficies:  #111A2E (oscuro + contraste)
+Texto:        #EAF0FF (muy claro)
+Primario:     #3B82F6 (azul)
+Accent:       #22C55E (verde para CTAs)
+Muted:        #A9B4D0 (gris para textos secundarios)
+
+
+================================================================================
+8. TIPOGRAFÍAS (Google Fonts)
+================================================================================
+
+Títulos (h1, h2, h3...):    Poppins 600/700
+Cuerpo (p, label, etc.):    Inter 400/500
+
+
+================================================================================
+9. RESPONSIVE DESIGN
+================================================================================
+
+✓ Probado en:
+  - 360px (iPhone SE)
+  - 640px (Tablets)
+  - 960px+ (Desktop)
+
+Las imágenes y videos se adaptan automáticamente.
+Max-width: 960px mantiene legibilidad en pantallas grandes.
+
+
+================================================================================
+10. NOTA SOBRE EL QUIZ DE YOUTUBE
+================================================================================
+
+⚠️  LIMITACIÓN TÉCNICA:
+    El iframe de YouTube no permite control remoto del playback
+    sin la IFrame API.
+    
+    Por eso el "Modo Quiz" es un overlay temporal que no pausa
+    realmente el video, sino que muestra preguntas en tiempo
+    (basadas en un temporizador interno, no en el video real).
+
+    Esto es una solución práctica para una landing educativa.
+    Para una integración real, necesitarías:
+    - Usar la IFrame API de YouTube
+    - Servidor backend
+    - Base de datos para guardar respuestas
+
+
+================================================================================
+11. CHECKLIST DE PRUEBA
+================================================================================
+
+□ Ver la página en escritorio (960px)
+□ Ver en tablet (640px)
+□ Ver en móvil (360px)
+□ Hacer clic en "Ver videotutorial" (scroll suave)
+□ Cambiar entre tabs Edpuzzle/YouTube
+□ Iniciar Modo Quiz y responder preguntas
+□ Expandir preguntas del FAQ
+□ Marcar checkboxes de actividad
+□ Presionar Tab para navegar por teclado
+□ Presionar Shift+Tab para retroceder
+□ Verificar que el foco sea visible (outline azul)
+□ Hacer clic en "Skip to content" (si es visible)
+□ Probar en al menos 2 navegadores diferentes
+
+
+================================================================================
+12. CONTACTO / SOPORTE
+================================================================================
+
+Autoría: Marcos Argandoña
+Año: 2026
+Licencia: Recurso en Abierto (Uso educativo libre)
+
+Para reportar bugs o sugerencias, revisa los comentarios en:
+- index.html (estructura)
+- css/styles.css (estilos)
+- js/main.js (lógica)
+
+
+================================================================================
+¡LISTO PARA USAR! 🚀
+================================================================================
+
+Si tienes dudas, consulta el archivo README.md que incluye:
+- Instrucciones detalladas
+- Guía de accesibilidad
+- Troubleshooting
+- Próximos pasos (Firebase, etc.)
+
+¡Feliz aprendizaje! 📚
+
+-->

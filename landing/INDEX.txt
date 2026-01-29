@@ -1,0 +1,280 @@
+📍 ÍNDICE DE DOCUMENTOS — Landing Page Actividad 1
+═══════════════════════════════════════════════════
+
+¿DÓNDE BUSCAR INFORMACIÓN?
+
+┌─────────────────────────────────────────────────────────────────────┐
+│ 🚀 ¿QUIERO EMPEZAR RÁPIDO? (5 minutos)                              │
+├─────────────────────────────────────────────────────────────────────┤
+│                                                                      │
+│  → Lee: QUICKSTART.txt                                              │
+│     • Cómo ejecutar en tu computadora                               │
+│     • 3 formas de abrir la página                                   │
+│     • Dónde reemplazar URLs de videos                               │
+│     • Checklist de prueba básica                                    │
+│                                                                      │
+│  Tiempo estimado: 5-10 minutos                                      │
+│                                                                      │
+└─────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────┐
+│ 📖 ¿QUIERO ENTENDER LA ESTRUCTURA? (20 minutos)                      │
+├─────────────────────────────────────────────────────────────────────┤
+│                                                                      │
+│  → Lee: VISUAL_GUIDE.md                                             │
+│     • Diagramas ASCII de todas las secciones                        │
+│     • Qué hay en cada sección                                       │
+│     • Paleta de colores explicada                                   │
+│     • Responsive breakpoints                                        │
+│     • Flujo de usuarios                                             │
+│                                                                      │
+│  Tiempo estimado: 15-20 minutos                                     │
+│                                                                      │
+└─────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────┐
+│ 🗺️  ¿QUIERO NAVEGAR LOS ARCHIVOS? (25 minutos)                      │
+├─────────────────────────────────────────────────────────────────────┤
+│                                                                      │
+│  → Lee: MAPA_NAVEGACION.md                                          │
+│     • Estructura jerárquica HTML completa                           │
+│     • IDs y clases CSS principales                                  │
+│     • Variables JavaScript                                          │
+│     • Tabla de elementos y ubicaciones                              │
+│     • Cómo encontrar y editar secciones                             │
+│                                                                      │
+│  Tiempo estimado: 20-25 minutos                                     │
+│                                                                      │
+└─────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────┐
+│ 🔧 ¿QUIERO ENTENDER EL CÓDIGO? (45 minutos)                         │
+├─────────────────────────────────────────────────────────────────────┤
+│                                                                      │
+│  → Lee: README.md                                                   │
+│     • Descripción técnica completa                                  │
+│     • Funcionalidades detalladas                                    │
+│     • Accesibilidad WCAG 2.1 AA explicada                           │
+│     • Guía de estilos CSS                                           │
+│     • Troubleshooting si algo falla                                 │
+│     • Próximos pasos para desarrollo                                │
+│                                                                      │
+│  Tiempo estimado: 40-50 minutos                                     │
+│                                                                      │
+└─────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────┐
+│ ✅ ¿NECESITO UN RESUMEN COMPLETO? (15 minutos)                      │
+├─────────────────────────────────────────────────────────────────────┤
+│                                                                      │
+│  → Lee: ENTREGA_RESUMEN.txt                                         │
+│     • Qué se entregó y dónde                                        │
+│     • Estadísticas del proyecto                                     │
+│     • Características implementadas                                 │
+│     • Checklist final de QA                                         │
+│     • Próximos pasos recomendados                                   │
+│                                                                      │
+│  Tiempo estimado: 10-15 minutos                                     │
+│                                                                      │
+└─────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────┐
+│ 📝 ¿DEBO EDITAR EL CÓDIGO?                                          │
+├─────────────────────────────────────────────────────────────────────┤
+│                                                                      │
+│  1. HTML CONTENT (Texto, enlaces, estructura)                       │
+│     → Archivo: index.html                                           │
+│     → Busca comentarios <!-- ... -->                                │
+│     → Reemplaza EDPUZZLE_EMBED_URL y YOUTUBE_EMBED_URL              │
+│                                                                      │
+│  2. CSS STYLES (Colores, espaciado, diseño)                         │
+│     → Archivo: css/styles.css                                       │
+│     → Variables CSS en :root (línea 1-20)                           │
+│     → Componentes por sección (busca comentarios)                   │
+│                                                                      │
+│  3. JS FUNCTIONALITY (Tabs, Quiz, Accordion)                        │
+│     → Archivo: js/main.js                                           │
+│     → Funciones comentadas con // explicaciones                     │
+│     → Modifica lógica de quizState si es necesario                  │
+│                                                                      │
+└─────────────────────────────────────────────────────────────────────┘
+
+═══════════════════════════════════════════════════════════════════════
+
+ÁRBOL DE DOCUMENTOS:
+
+📂 landing/
+│
+├── 📄 index.html
+│   • Estructura HTML semántica
+│   • 424 líneas
+│   • Comentarios explicativos
+│   • Google Fonts preconectado
+│   • Se carga con:
+│     - css/styles.css
+│     - js/main.js
+│
+├── 📂 css/
+│   └── 📄 styles.css
+│       • CSS responsive mobile-first
+│       • ~900 líneas
+│       • Variables CSS :root
+│       • Media queries para responsive
+│       • Comentarios por sección
+│
+├── 📂 js/
+│   └── 📄 main.js
+│       • JavaScript vanilla (sin frameworks)
+│       • ~340 líneas
+│       • Funciones: initTabs, startQuiz, initAccordion
+│       • Comentarios en cada función
+│
+├── 📖 README.md (TÉCNICO - 45 min)
+│   • Descripción general
+│   • Características listadas
+│   • Instrucciones de ejecución
+│   • Guía de accesibilidad
+│   • Troubleshooting
+│   • Próximos pasos
+│
+├── ⚡ QUICKSTART.txt (RÁPIDO - 5 min)
+│   • Cómo ejecutar (3 opciones)
+│   • URLs a configurar
+│   • Checklist rápida
+│   • Funcionalidades principales
+│
+├── 🎨 VISUAL_GUIDE.md (VISUAL - 20 min)
+│   • Diagramas ASCII
+│   • Paleta de colores
+│   • Responsive breakpoints
+│   • Flujos de usuario
+│   • Tabla de componentes
+│
+├── 🗺️  MAPA_NAVEGACION.md (REFERENCIA - 25 min)
+│   • Estructura jerárquica HTML
+│   • Tabla de IDs y clases
+│   • Variables JavaScript
+│   • Breakpoints responsive
+│   • Cómo localizar elementos
+│
+├── ✅ ENTREGA_RESUMEN.txt (COMPLETO - 15 min)
+│   • Estadísticas del proyecto
+│   • Características implementadas
+│   • Checklist de QA
+│   • Instrucciones de ejecución
+│   • Próximos pasos
+│
+└── 📋 INDEX.txt (Este archivo)
+    • Guía para encontrar documentación
+    • Qué leer según tu necesidad
+
+═══════════════════════════════════════════════════════════════════════
+
+POR PERFIL DE USUARIO:
+
+👨‍🎓 ESTUDIANTE (Quiero aprender)
+   1. Lee QUICKSTART.txt (cómo ejecutar)
+   2. Abre la página en navegador
+   3. Sigue las secciones en orden
+   4. Completa la actividad
+   
+   Documentación útil: VISUAL_GUIDE.md
+
+📚 DOCENTE (Quiero entender el contenido)
+   1. Lee VISUAL_GUIDE.md (estructura)
+   2. Abre la página
+   3. Revisa FAQ para explicaciones
+   4. Personaliza según necesidades
+   
+   Documentación útil: README.md, MAPA_NAVEGACION.md
+
+👨‍💻 DESARROLLADOR (Quiero editar/mejorar)
+   1. Lee MAPA_NAVEGACION.md (estructura código)
+   2. Lee README.md (técnico)
+   3. Abre en VS Code
+   4. Modifica archivos necesarios
+   5. Prueba con Live Server
+   
+   Documentación útil: Todos (especialmente README.md)
+
+🎯 GERENTE/COORDINADOR (Quiero ver estado general)
+   1. Lee ENTREGA_RESUMEN.txt (qué se hizo)
+   2. Lee VISUAL_GUIDE.md (estructura visual)
+   3. Verifica checklist de QA
+   4. Autoriza próximos pasos
+   
+   Documentación útil: ENTREGA_RESUMEN.txt
+
+═══════════════════════════════════════════════════════════════════════
+
+PREGUNTAS FRECUENTES:
+
+¿Dónde empiezo?
+   → QUICKSTART.txt (5 minutos)
+
+¿Cómo se ve la página?
+   → VISUAL_GUIDE.md (20 minutos)
+
+¿Cómo funciona técnicamente?
+   → README.md (45 minutos)
+
+¿Dónde está cada elemento?
+   → MAPA_NAVEGACION.md (25 minutos)
+
+¿Qué se entregó?
+   → ENTREGA_RESUMEN.txt (15 minutos)
+
+¿Cómo edito X cosa?
+   → MAPA_NAVEGACION.md (busca el elemento)
+   → Luego ve a los archivos correspondientes
+
+¿Qué hago si X no funciona?
+   → README.md (sección Troubleshooting)
+
+¿Próximos pasos después de esto?
+   → README.md (sección Próximos pasos)
+   → O ENTREGA_RESUMEN.txt (sección Próximos pasos)
+
+═══════════════════════════════════════════════════════════════════════
+
+TIEMPO TOTAL DE LECTURA:
+
+Rápido (solo ejecutar):       ~5 minutos
+Intermedio (entender):        ~25 minutos
+Completo (todas las docs):    ~2 horas
+Desarrollo (editar código):   Depende de cambios
+
+═══════════════════════════════════════════════════════════════════════
+
+ACCIONES RECOMENDADAS POR ORDEN:
+
+1. ⚡ Ejecuta (QUICKSTART.txt)
+   └─ 5 minutos
+
+2. 🎨 Entiende visualmente (VISUAL_GUIDE.md)
+   └─ 20 minutos
+
+3. 🗺️ Navega el código (MAPA_NAVEGACION.md)
+   └─ 25 minutos
+
+4. 🔧 Lee técnico si necesitas (README.md)
+   └─ 45 minutos (opcional)
+
+5. ✅ Verifica estado (ENTREGA_RESUMEN.txt)
+   └─ 15 minutos
+
+TIEMPO TOTAL: ~110 minutos (1h 50 min) para lectura completa
+MÍNIMO RECOMENDADO: ~30 minutos (QUICKSTART + VISUAL_GUIDE)
+
+═══════════════════════════════════════════════════════════════════════
+
+¿LISTO PARA EMPEZAR?
+
+→ Abre: QUICKSTART.txt
+
+═══════════════════════════════════════════════════════════════════════
+
+Versión: 1.0.0 | Fecha: 28 enero 2026 | Autoría: Marcos Argandoña
+Licencia: Recurso en Abierto (Uso educativo libre)
+
+═══════════════════════════════════════════════════════════════════════

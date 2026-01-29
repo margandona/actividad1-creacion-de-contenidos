@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Recurso educativo: Creación de imagen profesional con IA - Actividad 1">
+    <title>Actividad 1: Imagen Profesional con IA | Recurso Educativo</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+    
+    <!-- Estilos -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Skip link para accesibilidad -->
+    <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <span class="badge badge-primary">Actividad 1</span>
+                <h1 class="header-title">Creación de Imagen Profesional con IA</h1>
+                <p class="header-subtitle">Curso: Inteligencia Artificial para Docentes en Formación</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contenido principal -->
+    <main id="main-content" class="main">
+        <div class="container">
+            
+            <!-- Sección: Objetivo de aprendizaje -->
+            <section class="section" aria-labelledby="objetivo-heading">
+                <div class="card">
+                    <h2 id="objetivo-heading" class="section-title">
+                        <span class="icon" aria-hidden="true">🎯</span>
+                        Objetivo de Aprendizaje
+                    </h2>
+                    <p class="text-body">
+                        Utilizar herramientas de IA para crear o mejorar una imagen de perfil profesional, mediante la correcta estructuración de prompts y la iteración de resultados, aplicando criterios técnicos, éticos y profesionales que permitan una representación auténtica y apropiada para entornos académicos y laborales.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Sección: Actividad principal -->
+            <section class="section" aria-labelledby="actividad-heading">
+                <div class="card">
+                    <h2 id="actividad-heading" class="section-title">
+                        <span class="icon" aria-hidden="true">📋</span>
+                        Actividad Principal
+                    </h2>
+                    <p class="text-body">
+                        Transforma una fotografía informal (selfie, foto casual) en una imagen de perfil profesional adecuada para tu CV, LinkedIn o portafolio académico. 
+                        Utilizarás herramientas de IA generativa para mejorar aspectos técnicos (iluminación, fondo, encuadre) y lograr un resultado que proyecte profesionalismo sin perder tu identidad.
+                    </p>
+                    <div class="alert alert-info">
+                        <strong>Importante:</strong> Debes usar una fotografía tuya propia como punto de partida. No utilices imágenes de otras personas ni intentes suplantar identidades.
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sección: Imagen del recurso (CV) -->
+            <section class="section" aria-labelledby="imagen-heading">
+                <h2 id="imagen-heading" class="section-title">
+                    <span class="icon" aria-hidden="true">📄</span>
+                    Vista Previa: Tu CV Profesional
+                </h2>
+                <p class="text-body section-intro">
+                    Sube tu imagen profesional y observa cómo se vería en un curriculum vitae real. Este es el resultado que podrías usar en LinkedIn, portafolios o solicitudes laborales.
+                </p>
+                
+                <div class="cv-container">
+                    <!-- Curriculum Vitae -->
+                    <article class="cv-document" role="article" aria-label="Curriculum Vitae de ejemplo">
+                        <!-- Header del CV -->
+                        <div class="cv-header">
+                            <div class="cv-photo-container">
+                                <img 
+                                    id="preview-image" 
+                                    src="assets/imagen-final.jpg" 
+                                    alt="Foto profesional del candidato"
+                                    class="cv-photo"
+                                    onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                                >
+                                <div class="cv-photo-placeholder" style="display: none;">
+                                    <span class="photo-icon" aria-hidden="true">👤</span>
+                                    <span class="photo-text">Tu foto aquí</span>
+                                </div>
+                            </div>
+                            <div class="cv-header-info">
+                                <h3 class="cv-name">Tu Nombre Completo</h3>
+                                <p class="cv-title">Docente en Formación | Especialista en IA Educativa</p>
+                                <div class="cv-contact">
+                                    <span class="cv-contact-item">📧 correo@ejemplo.com</span>
+                                    <span class="cv-contact-item">📱 +56 9 1234 5678</span>
+                                    <span class="cv-contact-item">💼 linkedin.com/in/tuperfil</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Perfil profesional -->
+                        <div class="cv-section">
+                            <h4 class="cv-section-title">Perfil Profesional</h4>
+                            <p class="cv-text">
+                                Docente en formación con enfoque en integración de tecnologías emergentes en el aula. 
+                                Experiencia en diseño de experiencias de aprendizaje innovadoras y uso de herramientas de 
+                                inteligencia artificial para potenciar el desarrollo de competencias del siglo XXI.
+                            </p>
+                        </div>
+
+                        <!-- Experiencia -->
+                        <div class="cv-section">
+                            <h4 class="cv-section-title">Experiencia Educativa</h4>
+                            <div class="cv-item">
+                                <div class="cv-item-header">
+                                    <strong class="cv-item-title">Práctica Docente</strong>
+                                    <span class="cv-item-date">2024 - Presente</span>
+                                </div>
+                                <p class="cv-item-subtitle">Establecimiento Educacional | Ciudad, Chile</p>
+                                <ul class="cv-list">
+                                    <li>Diseño e implementación de unidades didácticas con enfoque en aprendizaje activo</li>
+                                    <li>Integración de herramientas digitales para evaluación formativa</li>
+                                </ul>
+                            </div>
+                            <div class="cv-item">
+                                <div class="cv-item-header">
+                                    <strong class="cv-item-title">Ayudante de Cátedra</strong>
+                                    <span class="cv-item-date">2023 - 2024</span>
+                                </div>
+                                <p class="cv-item-subtitle">Universidad | Facultad de Educación</p>
+                                <ul class="cv-list">
+                                    <li>Apoyo en desarrollo de material didáctico digital</li>
+                                    <li>Facilitación de talleres sobre tecnología educativa</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Formación -->
+                        <div class="cv-section">
+                            <h4 class="cv-section-title">Formación Académica</h4>
+                            <div class="cv-item">
+                                <div class="cv-item-header">
+                                    <strong class="cv-item-title">Pedagogía en [Tu Especialidad]</strong>
+                                    <span class="cv-item-date">2021 - Presente</span>
+                                </div>
+                                <p class="cv-item-subtitle">Universidad | Chile</p>
+                            </div>
+                        </div>
+
+                        <!-- Competencias -->
+                        <div class="cv-section">
+                            <h4 class="cv-section-title">Competencias Destacadas</h4>
+                            <div class="cv-skills">
+                                <span class="cv-skill">Diseño Instruccional</span>
+                                <span class="cv-skill">Herramientas IA</span>
+                                <span class="cv-skill">Evaluación Formativa</span>
+                                <span class="cv-skill">Aprendizaje Colaborativo</span>
+                                <span class="cv-skill">Gestión Classroom</span>
+                                <span class="cv-skill">Pensamiento Crítico</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+                
+                <!-- Controles para subir imagen (fuera del CV) -->
+                <div class="cv-actions">
+                    <div class="cv-inputs-group">
+                        <div class="cv-input-wrapper">
+                            <label for="name-input" class="cv-input-label">Tu nombre completo:</label>
+                            <input 
+                                type="text" 
+                                id="name-input" 
+                                placeholder="Escribe tu nombre aquí"
+                                class="cv-input"
+                                aria-label="Nombre para mostrar en el CV"
+                                maxlength="100"
+                            >
+                        </div>
+                    </div>
+                    
+                    <input 
+                        type="file" 
+                        id="image-upload" 
+                        accept="image/jpeg,image/png,image/webp" 
+                        style="display: none;"
+                        aria-label="Seleccionar imagen profesional para el CV"
+                    >
+                    <label for="image-upload" class="btn btn-primary">
+                        <span aria-hidden="true">📸</span>
+                        Subir tu foto profesional
+                    </label>
+                    <p class="text-muted text-small">La imagen se mostrará solo como vista previa. No se guarda en servidor.</p>
+                </div>
+            </section>
+
+            <!-- Sección: Instrucciones paso a paso -->
+            <section class="section" aria-labelledby="instrucciones-heading">
+                <h2 id="instrucciones-heading" class="section-title">
+                    <span class="icon" aria-hidden="true">📝</span>
+                    Instrucciones Paso a Paso
+                </h2>
+                <div class="card">
+                    <ol class="steps-list">
+                        <li class="step-item">
+                            <strong>Prepara tu fotografía base:</strong> Selecciona una foto tuya donde tu rostro sea claramente visible. Puede ser informal (selfie, foto casual), pero asegúrate de que tenga buena resolución.
+                        </li>
+                        <li class="step-item">
+                            <strong>Elige una herramienta de IA:</strong> Puedes usar herramientas como DALL-E, Midjourney, Stable Diffusion, o plataformas de edición con IA (ej: Remove.bg + editores con IA). Investiga las opciones disponibles y gratuitas.
+                        </li>
+                        <li class="step-item">
+                            <strong>Estructura tu primer prompt:</strong> Comienza con un prompt básico. Ejemplo: "Convierte esta foto en una imagen profesional para LinkedIn". Observa el resultado.
+                        </li>
+                        <li class="step-item">
+                            <strong>Itera y mejora:</strong> Basándote en el resultado anterior, crea un prompt más específico añadiendo detalles técnicos (iluminación, fondo, encuadre, estilo). Revisa la sección "Ingeniería de prompts" más abajo.
+                        </li>
+                        <li class="step-item">
+                            <strong>Refina hasta lograr la versión final:</strong> Realiza al menos 3 iteraciones. Cada una debe ser más precisa y orientada al resultado deseado. Documenta los cambios que realizaste.
+                        </li>
+                        <li class="step-item">
+                            <strong>Evalúa el resultado:</strong> Verifica que la imagen cumpla con los criterios de calidad (ver sección "Criterios de calidad" más abajo) y principios éticos.
+                        </li>
+                        <li class="step-item">
+                            <strong>Guarda tu imagen final:</strong> Descarga la versión que consideres profesional y apropiada.
+                        </li>
+                        <li class="step-item">
+                            <strong>Redacta tu reflexión:</strong> Escribe un breve texto (150-300 palabras) explicando qué cambios hiciste en los prompts, por qué, y qué aprendiste del proceso.
+                        </li>
+                    </ol>
+                </div>
+            </section>
+
+            <!-- Sección: Entregables -->
+            <section class="section" aria-labelledby="entregables-heading">
+                <h2 id="entregables-heading" class="section-title">
+                    <span class="icon" aria-hidden="true">📦</span>
+                    Entregables de la Actividad
+                </h2>
+                <div class="cards-grid">
+                    <article class="card card-deliverable">
+                        <div class="card-icon" aria-hidden="true">🖼️</div>
+                        <h3 class="card-title">Imagen Final</h3>
+                        <p class="text-body">
+                            Tu imagen profesional resultante en formato JPG o PNG (mínimo 800x800px). Debe ser la versión que consideras apta para uso profesional.
+                        </p>
+                    </article>
+                    
+                    <article class="card card-deliverable">
+                        <div class="card-icon" aria-hidden="true">💭</div>
+                        <h3 class="card-title">Reflexión Breve</h3>
+                        <p class="text-body">
+                            Documento de texto (150-300 palabras) donde explicas: qué cambios realizaste en tus prompts entre iteraciones, qué decisiones tomaste, y qué aprendiste sobre ingeniería de prompts.
+                        </p>
+                    </article>
+                    
+                    <article class="card card-deliverable">
+                        <div class="card-icon" aria-hidden="true">🔗</div>
+                        <h3 class="card-title">Enlace de Compartición</h3>
+                        <p class="text-body">
+                            Sube ambos archivos (imagen + reflexión) a Google Drive o OneDrive y comparte el enlace público. Asegúrate de que los permisos permitan visualización.
+                        </p>
+                        <div class="alert alert-info">
+                            <small>Crea una carpeta llamada "Actividad1_IA" y comparte el enlace con permisos de "Cualquiera con el enlace puede ver".</small>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Sección: Ingeniería de prompts -->
+            <section class="section" aria-labelledby="prompts-heading">
+                <h2 id="prompts-heading" class="section-title">
+                    <span class="icon" aria-hidden="true">🔄</span>
+                    Ingeniería de Prompts: Proceso de Iteración
+                </h2>
+                <p class="text-body section-intro">
+                    La clave para obtener mejores resultados con IA es iterar. Aquí tienes tres ejemplos de cómo evolucionar tu prompt desde uno vago hasta uno optimizado:
+                </p>
+                
+                <div class="prompts-container">
+                    <article class="card prompt-card">
+                        <div class="prompt-header">
+                            <span class="badge badge-warning">Iteración 1: Prompt Vago</span>
+                            <span class="prompt-quality" aria-label="Calidad: Básica">⭐</span>
+                        </div>
+                        <h3 class="prompt-title">Primer intento (poco específico)</h3>
+                        <pre class="code-block"><code>"Haz mi foto más profesional"</code></pre>
+                        <div class="prompt-feedback">
+                            <strong>Problema:</strong> Demasiado genérico. La IA no tiene contexto suficiente sobre qué aspectos mejorar ni qué estilo buscas.
+                        </div>
+                    </article>
+
+                    <article class="card prompt-card">
+                        <div class="prompt-header">
+                            <span class="badge badge-primary">Iteración 2: Prompt Mejorado</span>
+                            <span class="prompt-quality" aria-label="Calidad: Intermedia">⭐⭐</span>
+                        </div>
+                        <h3 class="prompt-title">Segundo intento (más específico)</h3>
+                        <pre class="code-block"><code>"Transforma esta foto en una imagen de perfil profesional para LinkedIn. Mejora la iluminación, usa un fondo neutro, y asegura que el rostro esté bien enfocado. Estilo: fotografía corporativa realista."</code></pre>
+                        <div class="prompt-feedback">
+                            <strong>Mejora:</strong> Incluye contexto (LinkedIn), aspectos técnicos (iluminación, fondo) y estilo deseado. Ya hay dirección clara.
+                        </div>
+                    </article>
+
+                    <article class="card prompt-card">
+                        <div class="prompt-header">
+                            <span class="badge badge-accent">Iteración 3: Prompt Optimizado</span>
+                            <span class="prompt-quality" aria-label="Calidad: Avanzada">⭐⭐⭐</span>
+                        </div>
+                        <h3 class="prompt-title">Tercer intento (detallado y preciso)</h3>
+                        <pre class="code-block"><code>"Crea una imagen de perfil profesional realista para LinkedIn a partir de esta fotografía. Especificaciones técnicas:
+- Retrato tipo headshot, enfoque en rostro y hombros
+- Iluminación natural y suave desde el frente, sin sombras duras
+- Fondo: sólido gris claro o azul suave, desenfocado
+- Expresión: sonrisa natural y cercana, mirada directa
+- Vestimenta: mantener ropa actual si es apropiada, o sugerir blazer/camisa formal
+- Estilo: fotografía corporativa moderna, realista, alta resolución
+- Evitar filtros excesivos o efectos artificiales
+- Mantener fidelidad a las características faciales originales"</code></pre>
+                        <div class="prompt-feedback">
+                            <strong>Óptimo:</strong> Especifica formato, iluminación, composición, fondo, expresión, vestimenta y estilo. Incluye restricciones (evitar filtros). Resultado predecible y de calidad.
+                        </div>
+                    </article>
+                </div>
+
+                <div class="alert alert-success">
+                    <strong>💡 Consejo clave:</strong> Cada iteración debe basarse en lo que observaste en el resultado anterior. Si el fondo salió muy oscuro, especifícalo en el siguiente prompt. Si la expresión no fue la adecuada, ajusta esa parte. La iteración es aprendizaje.
+                </div>
+            </section>
+
+            <!-- Sección: Criterios de calidad -->
+            <section class="section" aria-labelledby="criterios-heading">
+                <h2 id="criterios-heading" class="section-title">
+                    <span class="icon" aria-hidden="true">✅</span>
+                    Criterios de Calidad (Checklist)
+                </h2>
+                <div class="card">
+                    <p class="text-body">
+                        Antes de entregar tu imagen final, verifica que cumpla con los siguientes criterios. Marca cada uno a medida que lo confirmes:
+                    </p>
+                    <ul class="checklist" role="list">
+                        <li class="checklist-item">
+                            <label class="checkbox-label">
+                                <input type="checkbox" class="checkbox-input" aria-describedby="check-1-desc">
+                                <span class="checkbox-custom" aria-hidden="true"></span>
+                                <span class="checkbox-text">
+                                    <strong>Resolución adecuada:</strong> Mínimo 800x800px, imagen nítida y sin pixelación.
+                                </span>
+                            </label>
+                            <p id="check-1-desc" class="visually-hidden">Verifica que la imagen tenga suficiente resolución para uso profesional</p>
+                        </li>
+                        <li class="checklist-item">
+                            <label class="checkbox-label">
+                                <input type="checkbox" class="checkbox-input" aria-describedby="check-2-desc">
+                                <span class="checkbox-custom" aria-hidden="true"></span>
+                                <span class="checkbox-text">
+                                    <strong>Iluminación profesional:</strong> Rostro bien iluminado, sin sombras duras ni subexposición.
+                                </span>
+                            </label>
+                            <p id="check-2-desc" class="visually-hidden">La iluminación debe ser uniforme y profesional</p>
+                        </li>
+                        <li class="checklist-item">
+                            <label class="checkbox-label">
+                                <input type="checkbox" class="checkbox-input" aria-describedby="check-3-desc">
+                                <span class="checkbox-custom" aria-hidden="true"></span>
+                                <span class="checkbox-text">
+                                    <strong>Fondo apropiado:</strong> Fondo neutro, limpio, sin elementos distractores.
+                                </span>
+                            </label>
+                            <p id="check-3-desc" class="visually-hidden">El fondo no debe distraer del sujeto principal</p>
+                        </li>
+                        <li class="checklist-item">
+                            <label class="checkbox-label">
+                                <input type="checkbox" class="checkbox-input" aria-describedby="check-4-desc">
+                                <span class="checkbox-custom" aria-hidden="true"></span>
+                                <span class="checkbox-text">
+                                    <strong>Encuadre correcto:</strong> Formato headshot (rostro y hombros), mirada directa.
+                                </span>
+                            </label>
+                            <p id="check-4-desc" class="visually-hidden">Composición tipo retrato profesional</p>
+                        </li>
+                        <li class="checklist-item">
+                            <label class="checkbox-label">
+                                <input type="checkbox" class="checkbox-input" aria-describedby="check-5-desc">
+                                <span class="checkbox-custom" aria-hidden="true"></span>
+                                <span class="checkbox-text">
+                                    <strong>Vestimenta profesional:</strong> Ropa adecuada para contexto laboral/académico.
+                                </span>
+                            </label>
+                            <p id="check-5-desc" class="visually-hidden">La vestimenta debe ser apropiada para el contexto profesional</p>
+                        </li>
+                        <li class="checklist-item">
+                            <label class="checkbox-label">
+                                <input type="checkbox" class="checkbox-input" aria-describedby="check-6-desc">
+                                <span class="checkbox-custom" aria-hidden="true"></span>
+                                <span class="checkbox-text">
+                                    <strong>Expresión apropiada:</strong> Sonrisa natural o expresión seria pero amable, accesible.
+                                </span>
+                            </label>
+                            <p id="check-6-desc" class="visually-hidden">La expresión facial debe transmitir profesionalismo y cercanía</p>
+                        </li>
+                        <li class="checklist-item">
+                            <label class="checkbox-label">
+                                <input type="checkbox" class="checkbox-input" aria-describedby="check-7-desc">
+                                <span class="checkbox-custom" aria-hidden="true"></span>
+                                <span class="checkbox-text">
+                                    <strong>Fidelidad a tu identidad:</strong> La imagen se ve como tú, sin distorsiones excesivas.
+                                </span>
+                            </label>
+                            <p id="check-7-desc" class="visually-hidden">La imagen debe ser una representación fiel de ti</p>
+                        </li>
+                        <li class="checklist-item">
+                            <label class="checkbox-label">
+                                <input type="checkbox" class="checkbox-input" aria-describedby="check-8-desc">
+                                <span class="checkbox-custom" aria-hidden="true"></span>
+                                <span class="checkbox-text">
+                                    <strong>Cumple principios éticos:</strong> Usaste tu propia fotografía, no suplantaste identidad.
+                                </span>
+                            </label>
+                            <p id="check-8-desc" class="visually-hidden">Verifica que has seguido las normas éticas</p>
+                        </li>
+                    </ul>
+                    <div class="checklist-summary">
+                        <p class="text-muted">
+                            <em>Esta checklist no guarda tu progreso. Úsala como guía de autoevaluación antes de entregar.</em>
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sección: Documenta tu Evidencia -->
+            <section class="section" aria-labelledby="evidence-heading">
+                <div class="card">
+                    <h2 id="evidence-heading" class="section-title">
+                        <span class="icon" aria-hidden="true">📝</span>
+                        Documenta tu Experiencia
+                    </h2>
+                    
+                    <!-- Formulario de Evidencias -->
+                    <form id="evidence-form" class="evidence-form">
+                        <!-- Campo: Reflexión -->
+                        <div class="form-group">
+                            <label for="reflection-input" class="form-label">
+                                💭 Tu Reflexión
+                            </label>
+                            <p class="form-hint">Escribe una breve reflexión (100-200 palabras) sobre lo que aprendiste y cómo iteraste tus prompts.</p>
+                            <textarea 
+                                id="reflection-input" 
+                                class="form-textarea"
+                                placeholder="Comparte tu reflexión aquí..."
+                                rows="6"
+                                aria-label="Escribe tu reflexión sobre la actividad"
+                            ></textarea>
+                            <div id="char-count" class="char-count">0 / 200 caracteres recomendados</div>
+                        </div>
+
+                        <!-- Campo: Link Compartido -->
+                        <div class="form-group">
+                            <label for="link-input" class="form-label">
+                                🔗 Link Compartido (Opcional)
+                            </label>
+                            <p class="form-hint">Comparte un enlace a tu trabajo (Google Drive, GitHub, etc.)</p>
+                            <input 
+                                type="url"
+                                id="link-input"
+                                class="form-input"
+                                placeholder="https://ejemplo.com"
+                                aria-label="URL del trabajo compartido"
+                            >
+                        </div>
+
+                        <!-- Botón Enviar -->
+                        <button type="submit" class="btn btn--primary btn--large" title="Enviar reflexión y evidencia">
+                            ✅ Enviar Reflexión
+                        </button>
+
+                        <!-- Mensaje de Éxito -->
+                        <div id="success-message" class="success-message" style="display: none;">
+                            <span class="success-icon">✓</span>
+                            <div>
+                                <strong>¡Excelente!</strong>
+                                <p>Tu reflexión ha sido registrada correctamente. ¡Gracias por completar la actividad!</p>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </section>
+
+            <!-- Sección: Ética y buenas prácticas -->
+            <section class="section" aria-labelledby="etica-heading">
+                <h2 id="etica-heading" class="section-title">
+                    <span class="icon" aria-hidden="true">⚖️</span>
+                    Ética y Buenas Prácticas
+                </h2>
+                <div class="card card-ethics">
+                    <div class="ethics-content">
+                        <div class="ethics-item">
+                            <div class="ethics-icon" aria-hidden="true">✓</div>
+                            <div class="ethics-text">
+                                <h3 class="ethics-title">Usa tu propia fotografía</h3>
+                                <p>Solo debes trabajar con imágenes tuyas. Utilizar fotos de otras personas sin su consentimiento es una violación de privacidad y puede tener consecuencias legales.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="ethics-item">
+                            <div class="ethics-icon" aria-hidden="true">✓</div>
+                            <div class="ethics-text">
+                                <h3 class="ethics-title">Evita la suplantación de identidad</h3>
+                                <p>No modifiques tu imagen de manera que representes a otra persona o cambies tu identidad de forma engañosa. La autenticidad es clave en entornos profesionales.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="ethics-item">
+                            <div class="ethics-icon" aria-hidden="true">✓</div>
+                            <div class="ethics-text">
+                                <h3 class="ethics-title">Representación realista</h3>
+                                <p>Si bien puedes mejorar aspectos técnicos (iluminación, fondo), evita alteraciones excesivas que distorsionen tu apariencia real. Los filtros extremos o cambios irreales pueden generar desconfianza.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="ethics-item">
+                            <div class="ethics-icon" aria-hidden="true">✓</div>
+                            <div class="ethics-text">
+                                <h3 class="ethics-title">Uso responsable de IA</h3>
+                                <p>Las herramientas de IA son poderosas. Úsalas para mejorar, no para engañar. Considera el impacto social y ético de las imágenes que generas y compartes.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="ethics-item">
+                            <div class="ethics-icon" aria-hidden="true">✓</div>
+                            <div class="ethics-text">
+                                <h3 class="ethics-title">Respeto por la privacidad</h3>
+                                <p>Al compartir tu trabajo, asegúrate de no incluir información sensible o privada de terceros. Protege tu propia privacidad configurando correctamente los permisos de tus archivos compartidos.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="alert alert-warning">
+                        <strong>⚠️ Importante:</strong> Este recurso educativo promueve el uso ético y responsable de la IA. Cualquier uso indebido de las herramientas o técnicas aquí presentadas es responsabilidad del usuario y puede tener consecuencias académicas o legales.
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- Sección: Navegación -->
+    <section id="navigation-section" class="section section--neutral" style="text-align: center; padding: 2rem;">
+        <div class="container">
+            <a href="../landing/index.html" class="btn btn--secondary" title="Ir a la actividad interactiva">
+                🎯 Ir a Actividad Interactiva
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="footer-text">
+                    <strong>Recurso Educativo Abierto</strong> — Diseñado por Marcos Argandoña
+                </p>
+                <p class="footer-text text-muted">
+                    © 2026 | Este recurso está disponible para uso educativo libre.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>

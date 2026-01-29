@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Actividad 1 — IA para docentes. Aprende ingeniería de prompts, iteración y generación de contenido profesional.">
+    <title>Actividad 1 — IA para docentes | Recurso Educativo en Abierto</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Estilos -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Skip Link para Accesibilidad -->
+    <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <h1 class="header__title">Actividad 1</h1>
+            <p class="header__subtitle">IA para docentes: Ingeniería de prompts y generación de contenido</p>
+            
+            <nav class="header__nav" aria-label="Navegación principal">
+                <button class="btn btn--primary" onclick="document.querySelector('#video-section').scrollIntoView({ behavior: 'smooth' })">
+                    Ver videotutorial
+                </button>
+                <a href="../recurso-educativo-1/index.html" class="btn btn--secondary" title="Ir al recurso educativo completo">
+                    Abrir Recurso Educativo
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <!-- Sección: Qué Aprenderás -->
+        <section id="outcomes-section" class="section section--light">
+            <div class="container">
+                <h2 class="section__title">¿Qué aprenderás?</h2>
+                
+                <div class="cards-grid">
+                    <article class="card">
+                        <h3 class="card__title">Ingeniería de Prompts</h3>
+                        <p class="card__text">Diseña instrucciones claras y precisas para obtener resultados de calidad de herramientas de IA.</p>
+                    </article>
+
+                    <article class="card">
+                        <h3 class="card__title">Iteración Efectiva</h3>
+                        <p class="card__text">Mejora progresivamente tus prompts mediante retroalimentación y refinamiento estratégico.</p>
+                    </article>
+
+                    <article class="card">
+                        <h3 class="card__title">Criterios de Calidad</h3>
+                        <p class="card__text">Identifica y aplica estándares profesionales para evaluar contenido generado por IA.</p>
+                    </article>
+
+                    <article class="card">
+                        <h3 class="card__title">Ética y Buen Uso</h3>
+                        <p class="card__text">Integra buenas prácticas éticas, citas correctas y responsabilidad profesional en tu trabajo.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección: Videotutorial -->
+        <section id="video-section" class="section section--dark">
+            <div class="container">
+                <h2 class="section__title">Videotutorial Interactivo</h2>
+                
+                <!-- Tabs para seleccionar plataforma -->
+                <div class="tabs" role="tablist" aria-label="Selecciona la plataforma del videotutorial">
+                    <button 
+                        class="tab-button tab-button--active" 
+                        role="tab" 
+                        aria-selected="true" 
+                        aria-controls="edpuzzle-panel"
+                        id="tab-edpuzzle"
+                    >
+                        📚 Edpuzzle
+                    </button>
+                    <button 
+                        class="tab-button" 
+                        role="tab" 
+                        aria-selected="false" 
+                        aria-controls="youtube-panel"
+                        id="tab-youtube"
+                    >
+                        ▶ YouTube + Quiz
+                    </button>
+                </div>
+
+                <!-- Panel Edpuzzle -->
+                <div id="edpuzzle-panel" class="tab-panel tab-panel--active" role="tabpanel" aria-labelledby="tab-edpuzzle">
+                    <div class="video-container">
+                        <div class="edpuzzle-wrapper">
+                            <iframe width="590" height="475" src="https://edpuzzle.com/embed/media/697ab88b01aec4016e621423" frameborder="0" allowfullscreen></iframe>
+                        </div>
+                        <p class="video-note"><strong>Nota:</strong> En Edpuzzle puedes responder preguntas interactivas directamente en el video.</p>
+                    </div>
+                </div>
+
+                <!-- Panel YouTube + Quiz -->
+                <div id="youtube-panel" class="tab-panel" role="tabpanel" aria-labelledby="tab-youtube" hidden>
+                    <div class="video-container">
+                        <div class="video-wrapper">
+                            <!-- Nota: Reemplaza YOUTUBE_EMBED_URL con la URL real del embed de YouTube -->
+                            <iframe 
+                                id="youtube-video"
+                                class="video-iframe"
+                                src="https://www.youtube.com/embed/Szrw7RZz4Uc" 
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                allowfullscreen
+                                title="Videotutorial: Ingeniería de Prompts en YouTube"
+                            ></iframe>
+                        </div>
+
+                        <div class="quiz-controls">
+                            <button id="quiz-start-btn" class="btn btn--accent" title="Inicia el modo quiz con preguntas temporizadas">
+                                🎯 Iniciar Modo Quiz
+                            </button>
+                            <p id="quiz-timer" class="quiz-timer" aria-live="polite" aria-atomic="true" style="display: none;">
+                                Tiempo: <span id="timer-display">0:00</span>
+                            </p>
+                        </div>
+
+                        <p class="video-note">
+                            <strong>Modo Quiz:</strong> Al iniciar, aparecerán preguntas a los 2:00 y 4:00 minutos. 
+                            <em>(Nota técnica: El iframe de YouTube no permite control remoto de reproducción sin la API, por lo que las preguntas se muestran mediante overlays sincronizados con un temporizador interno, no con el video real.)</em>
+                        </p>
+                    </div>
+
+                    <!-- Overlay Quiz: Pregunta 1 -->
+                    <div id="quiz-overlay-1" class="quiz-overlay" role="dialog" aria-labelledby="quiz-question-1" aria-modal="true" style="display: none;">
+                        <div class="quiz-modal">
+                            <button class="quiz-close" aria-label="Cerrar pregunta" onclick="closeQuizQuestion(1)"></button>
+                            <h3 id="quiz-question-1" class="quiz-title">Pregunta 1 de 2</h3>
+                            <p class="quiz-question-text">
+                                "La iteración del prompt mejora progresivamente el resultado."
+                            </p>
+                            <div class="quiz-options">
+                                <button class="quiz-option" onclick="answerQuiz(1, true)" data-answer="true">
+                                    ✓ Verdadero
+                                </button>
+                                <button class="quiz-option" onclick="answerQuiz(1, false)" data-answer="false">
+                                    ✗ Falso
+                                </button>
+                            </div>
+                            <div id="quiz-feedback-1" class="quiz-feedback" style="display: none;"></div>
+                        </div>
+                    </div>
+
+                    <!-- Overlay Quiz: Pregunta 2 -->
+                    <div id="quiz-overlay-2" class="quiz-overlay" role="dialog" aria-labelledby="quiz-question-2" aria-modal="true" style="display: none;">
+                        <div class="quiz-modal">
+                            <button class="quiz-close" aria-label="Cerrar pregunta" onclick="closeQuizQuestion(2)"></button>
+                            <h3 id="quiz-question-2" class="quiz-title">Pregunta 2 de 2</h3>
+                            <p class="quiz-question-text">
+                                "La IA reemplaza completamente el criterio profesional del docente."
+                            </p>
+                            <div class="quiz-options">
+                                <button class="quiz-option" onclick="answerQuiz(2, true)" data-answer="true">
+                                    ✓ Verdadero
+                                </button>
+                                <button class="quiz-option" onclick="answerQuiz(2, false)" data-answer="false">
+                                    ✗ Falso
+                                </button>
+                            </div>
+                            <div id="quiz-feedback-2" class="quiz-feedback" style="display: none;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección: FAQ / Conceptos Clave -->
+        <section id="faq-section" class="section section--light">
+            <div class="container">
+                <h2 class="section__title">FAQ & Conceptos Clave</h2>
+                <p class="section__subtitle">Preguntas frecuentes e ideas clave sobre ingeniería de prompts.</p>
+
+                <div class="accordion">
+                    <!-- FAQ 1 -->
+                    <details class="accordion-item">
+                        <summary class="accordion-trigger">
+                            ¿Qué es un prompt?
+                            <span class="accordion-icon" aria-hidden="true">▼</span>
+                        </summary>
+                        <div class="accordion-content">
+                            <p>
+                                Un <strong>prompt</strong> es una instrucción o pregunta que le haces a una herramienta de IA. 
+                                Es como "hablar" con el modelo de IA para obtener un resultado específico. 
+                                Un buen prompt es claro, contextual y detallado.
+                            </p>
+                        </div>
+                    </details>
+
+                    <!-- FAQ 2 -->
+                    <details class="accordion-item">
+                        <summary class="accordion-trigger">
+                            ¿Qué significa iterar un prompt?
+                            <span class="accordion-icon" aria-hidden="true">▼</span>
+                        </summary>
+                        <div class="accordion-content">
+                            <p>
+                                <strong>Iterar</strong> es mejorar tu prompt paso a paso basándote en los resultados obtenidos. 
+                                Si la IA te da algo genérico o incorrecto, ajustas la instrucción para aclarar lo que quieres. 
+                                Por ejemplo: agregar ejemplos, cambiar el tono, añadir restricciones, o especificar el formato.
+                            </p>
+                            <pre><code>Ejemplo de iteración:
+
+❌ Prompt v1: "Escribe un email"
+✓ Prompt v2: "Escribe un email profesional de 150 palabras 
+              dirigido a un cliente para proponer un proyecto 
+              de diseño gráfico. Tono: formal pero amable."</code></pre>
+                        </div>
+                    </details>
+
+                    <!-- FAQ 3 -->
+                    <details class="accordion-item">
+                        <summary class="accordion-trigger">
+                            ¿Por qué un prompt vago produce resultados genéricos?
+                            <span class="accordion-icon" aria-hidden="true">▼</span>
+                        </summary>
+                        <div class="accordion-content">
+                            <p>
+                                Las IA responden según la información que proporcionas. 
+                                Si tu instrucción es vaga, el modelo asume y genera algo "promedio" o generalista. 
+                                Más detalles = resultados más específicos y útiles.
+                            </p>
+                            <p><strong>Clave:</strong> Sé específico con contexto, objetivo, restricciones y formato esperado.</p>
+                        </div>
+                    </details>
+
+                    <!-- FAQ 4 -->
+                    <details class="accordion-item">
+                        <summary class="accordion-trigger">
+                            ¿Qué criterios hacen que algo sea "profesional" para CV/LinkedIn?
+                            <span class="accordion-icon" aria-hidden="true">▼</span>
+                        </summary>
+                        <div class="accordion-content">
+                            <p>Un contenido profesional debe tener:</p>
+                            <ul class="accordion-list">
+                                <li><strong>Claridad:</strong> Lenguaje correcto, sin errores.</li>
+                                <li><strong>Relevancia:</strong> Información pertinente al rol/contexto.</li>
+                                <li><strong>Estructura:</strong> Orden lógico, viñetas o párrafos bien formados.</li>
+                                <li><strong>Originalidad:</strong> Adaptado a ti, no genérico.</li>
+                                <li><strong>Verificación:</strong> Revisa y personaliza lo que genera la IA.</li>
+                            </ul>
+                        </div>
+                    </details>
+
+                    <!-- FAQ 5 -->
+                    <details class="accordion-item">
+                        <summary class="accordion-trigger">
+                            ¿Qué buenas prácticas éticas debo seguir?
+                            <span class="accordion-icon" aria-hidden="true">▼</span>
+                        </summary>
+                        <div class="accordion-content">
+                            <p><strong>Buenas prácticas éticas:</strong></p>
+                            <ul class="accordion-list">
+                                <li>🔍 <strong>Revisar y validar:</strong> La IA puede cometer errores; siempre verifica.</li>
+                                <li>✅ <strong>Citar el uso:</strong> Declara dónde usaste IA (en trabajos académicos/profesionales).</li>
+                                <li>🚫 <strong>No plagiar:</strong> No hagas pasar contenido generado como 100% tuyo sin mencionar la herramienta.</li>
+                                <li>🎯 <strong>Complementar, no reemplazar:</strong> Usa IA como herramienta de apoyo, no como sustituto de tu pensamiento crítico.</li>
+                                <li>🔐 <strong>Privacidad:</strong> No compartas datos sensibles o personales en prompts.</li>
+                            </ul>
+                        </div>
+                    </details>
+
+                    <!-- FAQ 6 -->
+                    <details class="accordion-item">
+                        <summary class="accordion-trigger">
+                            ¿Cómo cito la IA y las herramientas (APA 7) en trabajos académicos?
+                            <span class="accordion-icon" aria-hidden="true">▼</span>
+                        </summary>
+                        <div class="accordion-content">
+                            <p>
+                                Según APA 7, debes citar la IA en el texto y en referencias:
+                            </p>
+                            <pre><code><strong>En el texto:</strong>
+(OpenAI, 2024) o "ChatGPT afirma que..." (OpenAI, 2024)
+
+<strong>En Referencias:</strong>
+OpenAI. (2024). ChatGPT (4.0) [Large language model]. 
+  https://chat.openai.com/
+
+<strong>Aclaración:</strong> Especifica qué parte generó la IA 
+y qué parte es análisis tuyo.</code></pre>
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección: Accede al Recurso Educativo -->
+        <section id="resource-section" class="section section--dark">
+            <div class="container">
+                <article class="card card--large">
+                    <h2 class="card__title">Recurso Educativo Completo</h2>
+                    <p class="card__text">
+                        Accede a las lecciones interactivas, ejemplos paso a paso, ejercicios prácticos 
+                        y más recursos sobre ingeniería de prompts para docentes.
+                    </p>
+                    <a href="../recurso-educativo-1/index.html" class="btn btn--primary" title="Ir al recurso educativo completo">
+                        Abrir Recurso Educativo →
+                    </a>
+                </article>
+            </div>
+        </section>
+
+        <!-- Sección: Actividad del Estudiante -->
+        <section id="activity-section" class="section section--light">
+            <div class="container">
+                <h2 class="section__title">Actividad del Estudiante</h2>
+                <p class="section__subtitle">Sigue estos pasos y documenta tu aprendizaje.</p>
+
+                <!-- Checklist de pasos -->
+                <div class="activity-steps">
+                    <div class="step">
+                        <input type="checkbox" id="step-1" class="step__checkbox">
+                        <label for="step-1" class="step__label">
+                            <strong>Paso 1:</strong> Ver el videotutorial (Edpuzzle o YouTube)
+                        </label>
+                    </div>
+
+                    <div class="step">
+                        <input type="checkbox" id="step-2" class="step__checkbox">
+                        <label for="step-2" class="step__label">
+                            <strong>Paso 2:</strong> Leer el Recurso Educativo Completo
+                        </label>
+                    </div>
+
+                    <div class="step">
+                        <input type="checkbox" id="step-3" class="step__checkbox">
+                        <label for="step-3" class="step__label">
+                            <strong>Paso 3:</strong> Responder el FAQ y conceptos clave
+                        </label>
+                    </div>
+
+                    <div class="step">
+                        <input type="checkbox" id="step-4" class="step__checkbox">
+                        <label for="step-4" class="step__label">
+                            <strong>Paso 4:</strong> Realizar la práctica: generar 3 prompts iterados
+                        </label>
+                    </div>
+
+                    <div class="step">
+                        <input type="checkbox" id="step-5" class="step__checkbox">
+                        <label for="step-5" class="step__label">
+                            <strong>Paso 5:</strong> Captura de pantalla de resultados y reflexión
+                        </label>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección: Próximamente (Placeholder) -->
+        <section id="coming-soon-section" class="section section--dark">
+            <div class="container">
+                <div class="coming-soon-card">
+                    <h2>🔜 Próximamente</h2>
+                    <p>
+                        <strong>Registro de evidencias y comentarios (Firebase)</strong><br>
+                        Pronto podrás enviar tus evidencias directamente desde esta plataforma, 
+                        recibir retroalimentación personalizada y acceder a un registro de tu progreso.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección: Evaluación de Satisfacción -->
+        <section id="satisfaction-section" class="section section--light">
+            <div class="container">
+                <h2 class="section__title">¿Cómo estuvo tu experiencia?</h2>
+                <p class="section__subtitle">Tu opinión es importante para mejorar este recurso educativo.</p>
+
+                <div class="satisfaction-container">
+                    <div class="satisfaction-scale">
+                        <button 
+                            class="satisfaction-emoji satisfaction-emoji--sad" 
+                            data-value="1" 
+                            title="Muy insatisfecho"
+                            aria-label="Muy insatisfecho"
+                        >
+                            😞
+                        </button>
+                        <button 
+                            class="satisfaction-emoji satisfaction-emoji--neutral" 
+                            data-value="2" 
+                            title="Insatisfecho"
+                            aria-label="Insatisfecho"
+                        >
+                            😐
+                        </button>
+                        <button 
+                            class="satisfaction-emoji satisfaction-emoji--okay" 
+                            data-value="3" 
+                            title="Neutral"
+                            aria-label="Neutral"
+                        >
+                            🙂
+                        </button>
+                        <button 
+                            class="satisfaction-emoji satisfaction-emoji--happy" 
+                            data-value="4" 
+                            title="Satisfecho"
+                            aria-label="Satisfecho"
+                        >
+                            😊
+                        </button>
+                        <button 
+                            class="satisfaction-emoji satisfaction-emoji--very-happy" 
+                            data-value="5" 
+                            title="Muy satisfecho"
+                            aria-label="Muy satisfecho"
+                        >
+                            😄
+                        </button>
+                    </div>
+
+                    <div id="satisfaction-message" class="satisfaction-message" style="display: none;">
+                        <span class="message-icon">💚</span>
+                        <p id="message-text"></p>
+                    </div>
+                </div>
+
+                
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p class="footer__text">
+                © 2026 Actividad 1 — IA para docentes | Autoría: Marcos Argandoña
+            </p>
+            <p class="footer__license">
+                📖 Recurso en Abierto | Libre para uso educativo
+            </p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+</body>
+</html>
