@@ -279,6 +279,28 @@ a:hover {
     font-size: 1rem;
 }
 
+/* Botón destacado (CTA) */
+.btn--cta {
+    position: relative;
+    box-shadow: 0 10px 25px rgba(59, 130, 246, 0.35);
+    border: 1px solid rgba(96, 165, 250, 0.6);
+}
+
+.btn--cta:hover {
+    box-shadow: 0 16px 35px rgba(59, 130, 246, 0.45);
+}
+
+.btn--cta::after {
+    content: "";
+    position: absolute;
+    inset: -6px;
+    border-radius: calc(var(--radius-md) + 6px);
+    border: 1px solid rgba(96, 165, 250, 0.35);
+    pointer-events: none;
+    opacity: 0.8;
+    animation: ctaPulse 2.4s ease-in-out infinite;
+}
+
 /* ============================================================================
    CARDS
    ============================================================================ */
@@ -350,6 +372,17 @@ a:hover {
     display: inline-block;
 }
 
+/* Bloques de llamado a la acción */
+.cta-block {
+    margin-top: var(--spacing-lg);
+    text-align: center;
+}
+
+.cta-block__text {
+    color: var(--muted);
+    margin-bottom: var(--spacing-md);
+}
+
 /* ============================================================================
    VIDEO / TABS
    ============================================================================ */
@@ -408,6 +441,17 @@ a:hover {
     to {
         opacity: 1;
         transform: translateY(0);
+    }
+}
+
+@keyframes ctaPulse {
+    0%, 100% {
+        transform: scale(1);
+        opacity: 0.65;
+    }
+    50% {
+        transform: scale(1.02);
+        opacity: 1;
     }
 }
 
